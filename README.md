@@ -7,7 +7,7 @@ I'm passionate about data, artificial intelligence, and building intelligent sol
 
 ## Projects
 
-[OCT-Rescue](https://github.com/zouhair-elalaoui/oct-rescue-retinal-ai) — A deep learning project that classifies retinal OCT scans (CNV, DRUSEN, NORMAL) with a patient-level split to avoid data leakage. It compares softmax regression, kNN, a small CNN and a fine-tuned ResNet18 (80.4% patient-level accuracy), adds a convolutional autoencoder for anomaly detection, and ships an in-browser demo with Grad-CAM explanations.
+[OCT-Rescue](https://github.com/zouhair-elalaoui/oct-rescue-retinal) — A deep learning project that classifies retinal OCT scans (CNV, DRUSEN, NORMAL) with a patient-level split to avoid data leakage. It compares softmax regression, kNN, a small CNN and a fine-tuned ResNet18 (80.4% patient-level accuracy), adds a convolutional autoencoder for anomaly detection, and ships an in-browser demo with Grad-CAM explanations.
 
 [World Cup Prediction Platform](https://github.com/zouhair-elalaoui/world-cup-prediction-platform) — A machine learning platform that predicts football match outcomes using historical data and XGBoost and Logistic Regression models. It also simulates the FIFA World Cup 2026 with 10,000 simulations.
 
